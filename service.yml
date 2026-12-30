@@ -7,8 +7,8 @@ guidance: GUIDANCE.md
 scalable: true
 options:
 - version: '9'
-  tag: '9.18.0'
-  digest: sha256:6073304b61e6d264ba82e7f4efb0f419f866a15c6986662a0bc6606dd807ac78
+  tag: '9.18.1'
+  digest: sha256:b3bb460eec075dc80f5d53275954cc56f0ea4e108672b6249141e7b6ea53003c
 - version: '8'
   tag: '8.40.0'
   digest: sha256:53073e798c8ef39ea2187e44cb67bab77894ea2509100b94c4fe3b461f7b2996
